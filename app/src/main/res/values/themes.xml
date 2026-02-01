@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Основная тема приложения (она у тебя, скорее всего, уже есть или называется по-другому) -->
+    <!-- Мы создадим новую тему СПЕЦИАЛЬНО для старта -->
+
+    <style name="Theme.App.Starting" parent="Theme.SplashScreen">
+        <!-- Цвет фона заставки (лучше сделать темным или белым, как у тебя в иконке) -->
+        <item name="windowSplashScreenBackground">#0F1724</item>
+
+        <!-- Твоя иконка (логотип) по центру -->
+        <item name="windowSplashScreenAnimatedIcon">@mipmap/ic_launcher_round</item>
+
+        <!-- Время показа иконки (не меняй, это стандарт) -->
+        <item name="windowSplashScreenAnimationDuration">500</item>
+
+        <!-- Тема, которая включится ПОСЛЕ заставки (обычная тема Андроида) -->
+        <item name="postSplashScreenTheme">@android:style/Theme.Material.Light.NoActionBar</item>
+    </style>
+</resources>
